@@ -937,12 +937,17 @@ namespace Gen_1PokemonCaptureSimulation
 
         private void LoadGameData()
         {
-            string[] saveData = File.ReadAllText("saveData.txt").Split(',');
-            string[] teamData = File.ReadAllText("teamData.txt").Split(',');
-            string[] pcData = File.ReadAllText("pcData.txt").Split(',');
+            if (!File.Exists("saveData.txt") || !File.Exists("teamData.txt") || !File.Exists("pcData.txt"))
+    {
+        MessageBox.Show("No save data found. Please save your game first.", "Load Error");
+        return;
+    }
+    string[] saveData = File.ReadAllText("saveData.txt").Split(',');
+    string[] teamData = File.ReadAllText("teamData.txt").Split(',');
+    string[] pcData = File.ReadAllText("pcData.txt").Split(',');
 
-            LoadGameState(saveData);
-            LoadPokemonData(teamData, pcData);
+    LoadGameState(saveData);
+    LoadPokemonData(teamData, pcData);
         }
 
         private void LoadGameState(string[] saveData)
