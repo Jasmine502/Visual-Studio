@@ -1,6 +1,8 @@
-﻿
+
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio 2012
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.11005.162
+MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Match Attax Scoring Calculator", "Match Attax Scoring Calculator\Match Attax Scoring Calculator.csproj", "{C68D434C-50D0-42D9-A8B3-08D7AF0F25E5}"
 EndProject
 Global

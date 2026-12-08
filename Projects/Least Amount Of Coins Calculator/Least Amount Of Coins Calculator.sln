@@ -1,6 +1,8 @@
-﻿
+
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio 2012
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.11005.162
+MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Least Amount Of Coins Calculator", "Least Amount Of Coins Calculator\Least Amount Of Coins Calculator.csproj", "{CA35EEE9-35C2-486A-9ADB-D06EE3A67E03}"
 EndProject
 Global

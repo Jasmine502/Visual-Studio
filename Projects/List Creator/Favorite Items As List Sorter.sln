@@ -1,6 +1,8 @@
-﻿
+
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio 2012
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.11005.162
+MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Favorite Items As List Sorter", "Favorite Items As List Sorter\Favorite Items As List Sorter.csproj", "{7D39E2DC-75C7-4B66-B011-0ED75F5CA11F}"
 EndProject
 Global

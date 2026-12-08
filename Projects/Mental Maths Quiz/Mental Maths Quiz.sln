@@ -1,6 +1,8 @@
-﻿
+
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio 2012
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.11005.162
+MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mental Maths Quiz", "Mental Maths Quiz\Mental Maths Quiz.csproj", "{E2CAA63A-378D-4CC0-BFED-5F1FA8EE25A2}"
 EndProject
 Global
